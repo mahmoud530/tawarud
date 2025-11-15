@@ -1,0 +1,20 @@
+views
+client commend delete
+session cu/fl home page
+
+when a freelancer comment we can click on his name
+
+promocode
+
+add links
+
+freelancer profile (tazbeet)
+
+all freelancer (in db bs)
+
+MAILER:
+request
+cancel
+review
+payment
+approval
